@@ -1,0 +1,57 @@
+{
+  "$schema": "https://docuforge.com/docs.json",
+  "name": "Documentation Generator",
+  "description": "A beautiful, customizable documentation generator",
+  "theme": "mint",
+  "colors": {
+    "primary": "#00D9A5",
+    "light": "#FFFFFF",
+    "dark": "#0A0A0A"
+  },
+  "navigation": [
+    {
+      "group": "Get started",
+      "pages": [
+        "introduction",
+        "quickstart",
+        "cli-installation"
+      ]
+    },
+    {
+      "group": "Organize",
+      "pages": [
+        "global-settings",
+        "navigation",
+        "pages"
+      ]
+    },
+    {
+      "group": "Customize",
+      "pages": [
+        "custom-domain",
+        "themes",
+        "fonts"
+      ]
+    }
+  ],
+  "topbarLinks": [
+    {
+      "name": "Documentation",
+      "url": "/"
+    },
+    {
+      "name": "Guides",
+      "url": "/guides"
+    },
+    {
+      "name": "API reference",
+      "url": "/api"
+    }
+  ],
+  "footerSocials": {
+    "twitter": "https://twitter.com/yourhandle",
+    "github": "https://github.com/yourusername",
+    "linkedin": "https://linkedin.com/company/yourcompany"
+  }
+}
+
